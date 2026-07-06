@@ -1,0 +1,22 @@
+{
+    "cSpell.language": "en,tr",
+    "cSpell.enabled": false,
+    "python.linting.flake8Enabled": true,
+    "python.linting.pylintEnabled": false,
+    "python.linting.flake8Args": [
+        "--ignore=E501,W291,W292,W293,E203,E266,W503,F403,F401,E402,E731,C901",
+        "--max-line-length=1000"
+    ],
+    "python.analysis.diagnosticSeverityOverrides": {
+        "reportMissingImports": "none",
+        "reportUnusedVariable": "none",
+        "reportUndefinedVariable": "none",
+        "reportGeneralTypeIssues": "none",
+        "reportOptionalMemberAccess": "none",
+        "reportAttributeAccessIssue": "none"
+    },
+    "explorer.exclude": {
+        "**/.gemini": true,
+        "**/__pycache__": true
+    }
+}
